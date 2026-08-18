@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Registration - RhythmRise</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+   <header class="header">
+
+        <div class="logo">
+            <span class="logo-symbol">💃</span>
+
+            <div>
+                <h1>RhythmRise</h1>
+                <p>Dance Academy</p>
+            </div>
+        </div>
+
+        <nav>
+         <a href="index.html">Home</a>
+            
+            <a href="styles.html">Dance Styles</a>
+          
+            <a href="registration.html">Registration</a>
+             <a href="about.html">About Us</a>
+            <a href="developer.html" class="active">Developers</a>
+        </nav>
+
+    </header>
+
+
+
+    <!-- Registration Header -->
+    <section class="registration-header">
+
+        <p class="section-label">
+            START YOUR JOURNEY
+        </p>
+
+        <h1>JOIN RHYTHMRISE</h1>
+
+        <p>
+            Take your first step into the world of dance.
+        </p>
+
+    </section>
+
+
+    <!-- Registration Form -->
+    <section class="form-section">
+
+        <form id="registrationForm">
+
+            <h2>REGISTRATION FORM</h2>
+
+            <p class="form-intro">
+                Fill in the information below to join our academy.
+            </p>
+
+
+            <!-- Name -->
+            <label for="name">
+                Full Name *
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+            >
+
+
+            <!-- Email -->
+            <label for="email">
+                Email *
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+
+            <!-- Age -->
+            <label for="age">
+                Age *
+            </label>
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Enter your age"
+                min="5"
+                max="100"
+            >
+
+
+            <!-- Dance Style -->
+            <label for="danceStyle">
+                Choose Dance Style *
+            </label>
+
+            <select id="danceStyle">
+
+                <option value="">
+                    Select a dance style
+                </option>
+
+                <option value="Hip-Hop">
+                    Hip-Hop
+                </option>
+
+                <option value="Ballet">
+                    Ballet
+                </option>
+
+                <option value="Contemporary">
+                    Contemporary
+                </option>
+
+                <option value="K-Pop">
+                    K-Pop Dance
+                </option>
+
+                <option value="Traditional">
+                    Traditional Dance
+                </option>
+
+                <option value="Jazz">
+                    Jazz
+                </option>
+
+            </select>
+
+
+            <!-- Experience -->
+            <label>
+                Experience Level *
+            </label>
+
+            <div class="radio-group">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="experience"
+                        value="Beginner"
+                    >
+                    Beginner
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="experience"
+                        value="Intermediate"
+                    >
+                    Intermediate
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="experience"
+                        value="Advanced"
+                    >
+                    Advanced
+                </label>
+
+            </div>
+
+
+            <!-- Time -->
+            <label for="time">
+                Preferred Class Time *
+            </label>
+
+            <select id="time">
+
+                <option value="">
+                    Select a time
+                </option>
+
+                <option value="Morning">
+                    Morning
+                </option>
+
+                <option value="Afternoon">
+                    Afternoon
+                </option>
+
+                <option value="Evening">
+                    Evening
+                </option>
+
+            </select>
+
+
+            <!-- Message -->
+            <label for="message">
+                Why do you want to learn dance?
+            </label>
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Tell us about your interest..."
+            ></textarea>
+
+
+            <!-- Submit -->
+            <button
+                type="submit"
+                class="submit-button">
+
+                REGISTER NOW 💃
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <!-- Footer Logo -->
+
+        <div class="footer-logo">
+
+            <span>💃</span>
+
+            <div>
+
+                <strong>
+                    RhythmRise
+                </strong>
+
+                <small>
+                    DANCE ACADEMY
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <!-- Social Media -->
+
+        <div class="follow">
+
+            <p>
+                Follow Us
+            </p>
+
+            <div class="socials">
+
+                <span>
+                    ●
+                </span>
+
+                <span>
+                    ◎
+                </span>
+
+                <span>
+                    ▶
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <p class="copyright">
+
+            © 2026 RhythmRise Dance Academy.
+            All rights reserved.
+
+            <br>
+
+            Developed by
+
+            <a href="developer.html">
+                Noor Kalima, Nur Zia and Dilara
+            </a>
+
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

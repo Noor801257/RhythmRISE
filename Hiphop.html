@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Dance Class | RhythmRise</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+    <div class="logo">
+
+        <span class="logo-symbol">💃</span>
+
+        <div>
+            <h1>RhythmRise</h1>
+            <p>Dance Academy</p>
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+            
+            <a href="styles.html">Dance Styles</a>
+          
+            <a href="registration.html">Registration</a>
+             <a href="about.html">About Us</a>
+            <a href="developer.html" class="active">Developers</a>
+
+        
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="booking-hero">
+
+
+    <div class="hero-text">
+
+        <p class="small-title">
+            FIND YOUR RHYTHM
+        </p>
+
+        <h2>
+            Book Your Class
+        </h2>
+
+        <h3 id="danceStyle">
+            Dance Class
+        </h3>
+
+        <p id="styleDescription">
+            Choose your preferred schedule and reserve
+            your dance class with RhythmRise.
+        </p>
+
+    </div>
+
+
+    <!-- NORMAL IMAGE - NO CIRCLE -->
+
+    <div class="hero-dancer">
+
+        <img
+            src="DDDDDD.jpeg"
+            alt="RhythmRise Dancer"
+        >
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     BOOKING FORM
+========================= -->
+
+<section class="booking-section">
+
+    <div class="booking-box">
+
+
+        <div class="section-heading">
+
+            <p>RESERVE YOUR PLACE</p>
+
+            <h2>
+                CLASS BOOKING DETAILS
+            </h2>
+
+        </div>
+
+
+        <form id="bookingForm">
+
+
+            <!-- =========================
+                 BASIC DETAILS
+            ========================== -->
+
+            <div class="form-grid">
+
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- PHONE -->
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- DATE -->
+
+                <div class="form-group">
+
+                    <label for="date">
+                        Preferred Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- TIME -->
+
+                <div class="form-group">
+
+                    <label for="time">
+                        Preferred Time
+                    </label>
+
+                    <select id="time" required>
+
+                        <option value="">
+                            Select time
+                        </option>
+
+                        <option value="09:00 AM">
+                            09:00 AM
+                        </option>
+
+                        <option value="11:00 AM">
+                            11:00 AM
+                        </option>
+
+                        <option value="02:00 PM">
+                            02:00 PM
+                        </option>
+
+                        <option value="04:00 PM">
+                            04:00 PM
+                        </option>
+
+                        <option value="06:00 PM">
+                            06:00 PM
+                        </option>
+
+                        <option value="08:00 PM">
+                            08:00 PM
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- EXPERIENCE -->
+
+                <div class="form-group">
+
+                    <label for="experience">
+                        Experience Level
+                    </label>
+
+                    <select id="experience" required>
+
+                        <option value="">
+                            Select level
+                        </option>
+
+                        <option value="Beginner">
+                            Beginner
+                        </option>
+
+                        <option value="Intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="Advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- NUMBER OF CLASSES -->
+
+                <div class="form-group">
+
+                    <label for="classes">
+                        Number of Classes
+                    </label>
+
+                    <select id="classes" required>
+
+                        <option value="">
+                            Select number
+                        </option>
+
+                        <option value="1">
+                            1 Class
+                        </option>
+
+                        <option value="4">
+                            4 Classes
+                        </option>
+
+                        <option value="8">
+                            8 Classes
+                        </option>
+
+                        <option value="12">
+                            12 Classes
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- INSTRUCTOR -->
+
+                <div class="form-group">
+
+                    <label for="instructor">
+                        Instructor Preference
+                    </label>
+
+                    <select id="instructor">
+
+                        <option value="Any Instructor">
+                            Any Instructor
+                        </option>
+
+                        <option value="Instructor 1">
+                            Instructor 1
+                        </option>
+
+                        <option value="Instructor 2">
+                            Instructor 2
+                        </option>
+
+                        <option value="Instructor 3">
+                            Instructor 3
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- NOTES -->
+
+                <div class="form-group full-width">
+
+                    <label for="notes">
+                        Additional Notes
+                    </label>
+
+                    <textarea
+                        id="notes"
+                        placeholder="Any special requests or notes..."
+                    ></textarea>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =========================
+                 PRICE
+            ========================== -->
+
+            <div class="price-box">
+
+
+                <div class="price-item">
+
+                    <span>
+                        Price per class
+                    </span>
+
+                    <strong>
+                        $15
+                    </strong>
+
+                </div>
+
+
+                <div class="price-item">
+
+                    <span>
+                        Number of classes
+                    </span>
+
+                    <strong id="classCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="price-item total-price">
+
+                    <span>
+                        TOTAL PRICE
+                    </span>
+
+                    <strong id="totalPrice">
+                        $0
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =========================
+                 PAYMENT
+            ========================== -->
+
+            <div class="payment-section">
+
+                <h2>
+                    PAYMENT METHOD
+                </h2>
+
+
+                <div class="payment-methods">
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="card"
+                            checked
+                        >
+
+                        <span>
+                            💳 Card
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="mobile"
+                        >
+
+                        <span>
+                            📱 Mobile Banking
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="cash"
+                        >
+
+                        <span>
+                            💵 Pay at Academy
+                        </span>
+
+                    </label>
+
+
+                </div>
+
+
+
+                <!-- CARD DETAILS -->
+
+                <div
+                    id="cardDetails"
+                    class="payment-details"
+                >
+
+
+                    <div class="form-group">
+
+                        <label for="cardName">
+                            Name on Card
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cardName"
+                            placeholder="Enter card holder name"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="cardNumber">
+                            Card Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cardNumber"
+                            placeholder="1234 5678 9012 3456"
+                            maxlength="19"
+                        >
+
+                    </div>
+
+
+                    <div class="card-row">
+
+
+                        <div class="form-group">
+
+                            <label for="expiry">
+                                Expiry Date
+                            </label>
+
+                            <input
+                                type="text"
+                                id="expiry"
+                                placeholder="MM/YY"
+                                maxlength="5"
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="cvv">
+                                CVV
+                            </label>
+
+                            <input
+                                type="password"
+                                id="cvv"
+                                placeholder="123"
+                                maxlength="3"
+                            >
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- MOBILE BANKING -->
+
+                <div
+                    id="mobileDetails"
+                    class="payment-details"
+                    style="display: none;"
+                >
+
+
+                    <div class="form-group">
+
+                        <label for="mobileBank">
+                            Select Mobile Banking
+                        </label>
+
+                        <select id="mobileBank">
+
+                            <option value="">
+                                Select payment method
+                            </option>
+
+                            <option value="bKash">
+                                bKash
+                            </option>
+
+                            <option value="Nagad">
+                                Nagad
+                            </option>
+
+                            <option value="Rocket">
+                                Rocket
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="mobileNumber">
+                            Mobile Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="mobileNumber"
+                            placeholder="01XXXXXXXXX"
+                        >
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- HIDDEN STYLE -->
+
+            <input
+                type="hidden"
+                id="selectedStyle"
+            >
+
+
+
+            <!-- BOOK BUTTON -->
+
+            <button
+                type="submit"
+                class="book-button"
+            >
+
+                PAY & BOOK NOW
+
+                <span>→</span>
+
+            </button>
+
+
+        </form>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     CLASS INFORMATION
+========================= -->
+
+<section class="class-info">
+
+
+    <div class="info-card">
+
+        <span>⏱</span>
+
+        <div>
+
+            <h3>
+                CLASS DURATION
+            </h3>
+
+            <p>
+                60 Minutes
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="info-card">
+
+        <span>👥</span>
+
+        <div>
+
+            <h3>
+                CLASS SIZE
+            </h3>
+
+            <p>
+                10 - 15 Students
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="info-card">
+
+        <span>★</span>
+
+        <div>
+
+            <h3>
+                PRICE PER CLASS
+            </h3>
+
+            <p>
+                $15
+            </p>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+
+    <!-- Footer Logo -->
+
+    <div class="footer-logo">
+
+        <span>💃</span>
+
+        <div>
+
+            <strong>
+                RhythmRise
+            </strong>
+
+            <small>
+                DANCE ACADEMY
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <!-- Social Media -->
+
+    <div class="follow">
+
+        <p>
+            Follow Us
+        </p>
+
+        <div class="socials">
+
+            <span>
+                ●
+            </span>
+
+            <span>
+                ◎
+            </span>
+
+            <span>
+                ▶
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Copyright -->
+
+    <p class="copyright">
+
+        © 2026 RhythmRise Dance Academy.
+        All rights reserved.
+
+        <br>
+
+        Developed by
+
+        <a href="developer.html">
+            Noor Kalima, Nur Zia and Dilara
+        </a>
+
+    </p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
